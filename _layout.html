@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>{{TITLE}} — HarvestLink</title>
+<meta name="description" content="HarvestLink 농업 인력 매칭 플랫폼의 {{TITLE}}"/>
+<style>
+:root{--bg:#0D0D0D;--sf:#0F1518;--bd:rgba(255,255,255,.08);--lime:#9ADFB3;--lime-t:#071310;--txt:#fff;--txt2:#aaa;--txt3:#666}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:var(--bg);color:var(--txt);font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard","Noto Sans KR",system-ui,sans-serif;line-height:1.7;-webkit-font-smoothing:antialiased}
+.hdr{position:sticky;top:0;background:rgba(13,13,13,.92);backdrop-filter:blur(14px);border-bottom:1px solid var(--bd);padding:14px 20px;display:flex;align-items:center;justify-content:space-between;z-index:10}
+.hdr .logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--lime);font-weight:900;letter-spacing:-.02em;font-size:16px}
+.hdr .logo .leaf{width:30px;height:30px;background:var(--lime);border-radius:8px;display:flex;align-items:center;justify-content:center;color:var(--lime-t);font-size:18px;font-weight:900}
+.hdr nav{display:flex;gap:18px}
+.hdr nav a{color:var(--txt2);text-decoration:none;font-size:13px;font-weight:600}
+.hdr nav a:hover,.hdr nav a.active{color:var(--lime)}
+.wrap{max-width:780px;margin:0 auto;padding:48px 24px 80px}
+h1{font-size:32px;font-weight:900;letter-spacing:-.03em;margin-bottom:16px;color:#fff}
+h2{font-size:22px;font-weight:900;margin:42px 0 14px;color:var(--lime);letter-spacing:-.02em}
+h3{font-size:17px;font-weight:800;margin:28px 0 10px;color:#fff}
+h4{font-size:15px;font-weight:800;margin:22px 0 8px;color:var(--txt)}
+p{margin-bottom:14px;color:var(--txt2);font-size:15px}
+ul,ol{margin:0 0 14px 22px}
+li{margin-bottom:6px;color:var(--txt2);font-size:15px}
+strong{color:#fff;font-weight:700}
+hr{border:none;border-top:1px solid var(--bd);margin:32px 0}
+blockquote{border-left:3px solid var(--lime);padding:12px 18px;margin:16px 0;background:var(--sf);border-radius:0 8px 8px 0;color:var(--txt2);font-size:14px}
+table{width:100%;border-collapse:collapse;margin:16px 0;font-size:14px}
+th,td{padding:10px 12px;border:1px solid var(--bd);text-align:left}
+th{background:var(--sf);color:#fff;font-weight:700}
+td{color:var(--txt2)}
+code{background:var(--sf);padding:2px 6px;border-radius:4px;color:var(--lime);font-size:.9em;font-family:'JetBrains Mono','SF Mono',Consolas,monospace}
+a{color:var(--lime);text-decoration:none;font-weight:600}
+a:hover{text-decoration:underline}
+.meta{display:flex;gap:18px;flex-wrap:wrap;font-size:12px;color:var(--txt3);margin:14px 0 32px;padding:14px 18px;background:var(--sf);border-radius:8px;border-left:3px solid var(--lime)}
+.meta b{color:var(--txt2);font-weight:700}
+.ftr{border-top:1px solid var(--bd);padding:32px 24px;text-align:center;color:var(--txt3);font-size:12px}
+.ftr a{color:var(--txt2)}
+@media (max-width:600px){h1{font-size:26px}h2{font-size:19px}.wrap{padding:32px 20px 60px}}
+</style>
+</head>
+<body>
+<header class="hdr">
+  <a href="./" class="logo"><span class="leaf">🌱</span>HarvestLink Legal</a>
+  <nav>
+    <a href="./privacy.html"{{NAV_PRIVACY}}>개인정보</a>
+    <a href="./terms.html"{{NAV_TERMS}}>이용약관</a>
+    <a href="https://able821029-oss.github.io/harvestlink-preview/" target="_blank">앱 보기 →</a>
+  </nav>
+</header>
+<main class="wrap">
+{{CONTENT}}
+</main>
+<footer class="ftr">
+  © 2026 HarvestLink · 본 페이지는 Google Play Store / App Store 등록 시 필수 공개 URL입니다.<br/>
+  <a href="https://github.com/able821029-oss/harvestlink-legal">GitHub</a> · 문의: <a href="mailto:able821029@gmail.com">able821029@gmail.com</a>
+</footer>
+</body>
+</html>
